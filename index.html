@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>
+			
+		</title>
+			<link rel="stylesheet" href="style.css">
+				<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css" integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	</head>
+	<body>
+		<div id="all" class="container">
+			<div class="info">
+				<div>
+					<center><h1 id="name">PhotoBooth</h1></center>
+							<div class="main"></div>
+						<center><img id="img" src="https://images.seeklogo.com/logo-png/15/2/instagram-logo-png_seeklogo-157880.png"></center>
+							<input type="checkbox" id="start" hidden>
+								<div id="startscreen">
+							<center><label id="sta-btn" for="start" style="padding:10px 60px;background:#FF00CB;border-radius:10px;color:white;">Start</label></center>
+								</div>
+								<input type="radio" name="filter" id="normal" checked hidden>
+								<input type="radio" name="filter" id="gray"  hidden>
+								<input type="radio" name="filter" id="sepia"  hidden>
+								<input type="radio" name="filter" id="blur"  hidden>
+								<input type="radio" name="filter" id="bright"  hidden>
+									
+								<!-- Editor Screen-->
+									<div id="editor">
+										<h1 id="h1">Photoeditor</h1>
+											
+	<div class="slider">
+
+    <!-- Radio buttons -->
+    <input type="radio" name="slide" id="s1" checked>
+    <input type="radio" name="slide" id="s2" >
+    <input type="radio" name="slide" id="s3">
+
+    <!-- Images -->
+    <div class="slides">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvFAO85i_zS0sDQIzUnj5_0GWwTtxeWpyMnw&s" class="slide" id="img1">
+        <img src="https://thumbs.dreamstime.com/b/image-shows-stack-zen-stones-yellow-flower-top-spa-environment-decor-stones-flowers-water-droplets-create-peaceful-vibe-385727084.jpg" class="slide" id="img2">
+        <img src="https://i.pinimg.com/736x/2d/95/e5/2d95e5886fc4c65a6778b5fee94a7d59.jpg" class="slide" id="img3">
+    </div>
+	
+    <!-- Left & Right Buttons -->
+    <div class="nav">
+        <!-- Left button: goes to previous image -->
+        <label for="s3" id="play-btn"><i class="ri-arrow-drop-left-fill"></i></label>
+        <label for="s2" id="play-btn"><i class="ri-arrow-drop-left-fill"></i></label>
+        <label for="s1" id="play-btn"><i class="ri-arrow-drop-left-fill"></i></label>
+
+        <!-- Right button: goes to next image -->
+        <label for="s2"><i class="ri-arrow-drop-right-fill"></i></label>
+        <label for="s3"><i class="ri-arrow-drop-right-fill"></i></label>
+        <label for="s1"><i class="ri-arrow-drop-right-fill"></i></label>
+    </div>
+	
+</div>
+						<div class="filter">
+							<label for="normal">Normal</label>
+							<label for="gray">grayscale</label>
+							<label for="sepia">Sepia</label>
+							<label for="blur">Blur</label>
+							<label for="bright">brightness</label>
+						</div>
+							
+										
+								<form><button type="submit" class="save-btn">Save</button></form>
+				</div>
+				</div>
+			</div>
+			<div class="photo">
+				<img class="pho" src="https://imgv3.fotor.com/images/share/Edit-text-in-image-online-in-seconds-for-free-with-Fotor.jpg">
+			</div>
+		</div>
+		<!--<img class="shop-img" src="https://cmsimages.shoppersstop.com/Houseofexclusive_Stip_Web_51cdc962e9/Houseofexclusive_Stip_Web_51cdc962e9.gif" alt="image">-->
+	</body>
+</html>
