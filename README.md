@@ -2,7 +2,7 @@
 
 This project is a front-end Photo Booth website created using HTML and CSS to practice CSS filter effects. The website includes a start button, image display section, and multiple filter options that apply visual effects to photos.
 
-
+Live demo:https://sanskruti-devkar.github.io/filter-site/
 
 # Features
 
